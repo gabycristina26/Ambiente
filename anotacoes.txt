@@ -1,0 +1,13 @@
+npm init -y criar o packege json 
+
+npm i express  criar o servidor
+
+npm i cors liberar o servidor para o html
+
+npm i dotenv criar variaveis de ambiente
+
+npm i nodemon rodar o serviço sem precisar parar
+
+.gitignore para NAO aubir para o github
+
+.env local para criar as variaveis
